@@ -4,24 +4,9 @@
  * Topics: String, Stack, Bracket Sequences
  * Language: Sort by:
  * LeetCode URL: https://leetcode.com/problems/valid-parentheses/
- * Solved on: 2026-10-02
+ * Solved on: 2026-11-30
+ * Runtime: 0 ms | Memory: 8.6 MB
  */
 
-class Solution {
-public:
-    bool isValid(string s) {
-        stack<char> st;
-        for(int i = 0; i < s.size(); i++){
-            if(s[i] == '(' || s[i] == '[' || s[i] == '{'){
-                st.push(s[i]);
-            }
-            else{
-                if(st.empty()){
-                    return false;
-                }
-                char ch = st.top();
-                if((ch == '(' && s[i] == ')') || (ch == '{' && s[i] == '}') || (ch == '[' && s[i] == ']')){
-                    st.pop();
-                }else{
-                    return false;
+c
 

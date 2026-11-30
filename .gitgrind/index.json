@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repositoryVersion": "1.0",
   "createdAt": "2026-10-02T19:18:54.533Z",
-  "updatedAt": "2026-11-29T09:25:35.088Z",
+  "updatedAt": "2026-11-30T06:45:54.858Z",
   "problems": {
     "1": {
       "platform": "LeetCode",
@@ -1870,9 +1870,9 @@
         "NeetCode 150"
       ],
       "contest": null,
-      "runtime": null,
-      "memory": null,
-      "solvedAt": "2026-10-02T20:10:23.217Z",
+      "runtime": "0 ms",
+      "memory": "8.6 MB",
+      "solvedAt": "2026-11-30T06:45:54.858Z",
       "url": "https://leetcode.com/problems/valid-parentheses/",
       "views": [
         "0020-valid-parentheses"
