@@ -4,22 +4,11 @@
  * Topics: Array, Bit Manipulation
  * Language: Sort by:
  * LeetCode URL: https://leetcode.com/problems/single-number-ii/
- * Solved on: 2026-10-06
- * Runtime: 0 ms | Memory: 13.27
+ * Solved on: 2026-12-01
+ * Runtime: 4
+ms | Memory: 16.13
 MB
  */
 
-class Solution {
-public:
-    int singleNumber(vector<int>& nums) {
-        sort(nums.begin(), nums.end());
-        for(int i = 1; i < n; i += 3){
-            if(nums[i] != nums[i - 1]){
-                return nums[i -1];
-            }
-        }
-        return nums[n - 1];
-    }
-        int n = nums.size();
-};
+c
 
