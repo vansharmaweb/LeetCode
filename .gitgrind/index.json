@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repositoryVersion": "1.0",
   "createdAt": "2026-10-02T19:18:54.533Z",
-  "updatedAt": "2026-12-01T14:02:45.719Z",
+  "updatedAt": "2026-12-02T16:12:40.869Z",
   "problems": {
     "1": {
       "platform": "LeetCode",
@@ -4323,9 +4323,9 @@
         "NeetCode 150"
       ],
       "contest": null,
-      "runtime": "0 ms",
-      "memory": "64.98\nMB",
-      "solvedAt": "2026-11-03T12:51:53.337Z",
+      "runtime": "6\nms",
+      "memory": "64.96\nMB",
+      "solvedAt": "2026-12-02T16:12:40.869Z",
       "url": "https://leetcode.com/problems/find-the-duplicate-number/",
       "views": [
         "0287-find-the-duplicate-number"

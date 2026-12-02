@@ -4,25 +4,11 @@
  * Topics: Array, Two Pointers, Binary Search, Bit Manipulation, Pigeonhole Principle, Floyd's Cycle Finding Algorithm
  * Language: Sort by:
  * LeetCode URL: https://leetcode.com/problems/find-the-duplicate-number/
- * Solved on: 2026-11-03
- * Runtime: 0 ms | Memory: 64.98
+ * Solved on: 2026-12-02
+ * Runtime: 6
+ms | Memory: 64.96
 MB
  */
 
-            fast = nums[fast];
-        slow = 0;
-        while(slow != fast){
-            slow = nums[slow];
-            slow = nums[slow];
-            fast = nums[nums[fast]];
-        }
-        while(slow != fast){
-class Solution {
-public:
-    int findDuplicate(vector<int>& nums) {
-        int slow = nums[0];
-        int fast = nums[nums[0]];
-
-        }
-        return slow;
+c
 
