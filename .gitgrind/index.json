@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repositoryVersion": "1.0",
   "createdAt": "2026-10-02T19:18:54.533Z",
-  "updatedAt": "2026-12-03T14:16:25.862Z",
+  "updatedAt": "2026-12-04T12:31:24.550Z",
   "problems": {
     "1": {
       "platform": "LeetCode",
@@ -5274,6 +5274,28 @@
         "3360-stone-removal-game"
       ],
       "commitMessage": "solve(easy): stone-removal-game | Math, Simulation"
+    },
+    "first-matching-character-from-both-ends": {
+      "platform": "LeetCode",
+      "number": "3884",
+      "title": "First Matching Character From Both Ends",
+      "difficulty": "Easy",
+      "language": "Sort by:",
+      "topics": [
+        "Two Pointers",
+        "String"
+      ],
+      "companies": [],
+      "sheets": [],
+      "contest": null,
+      "runtime": "0 ms",
+      "memory": "8.72\nMB",
+      "solvedAt": "2026-12-04T12:31:24.550Z",
+      "url": "https://leetcode.com/problems/first-matching-character-from-both-ends/",
+      "views": [
+        "3884-first-matching-character-from-both-ends"
+      ],
+      "commitMessage": "solve(easy): first-matching-character-from-both-ends | Two Pointers, String"
     }
   }
 }

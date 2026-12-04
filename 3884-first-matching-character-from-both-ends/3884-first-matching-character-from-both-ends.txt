@@ -1,0 +1,27 @@
+/*
+ * Problem: First Matching Character From Both Ends (#3884)
+ * Difficulty: Easy
+ * Topics: Two Pointers, String
+ * Language: Sort by:
+ * LeetCode URL: https://leetcode.com/problems/first-matching-character-from-both-ends/
+ * Solved on: 2026-12-04
+ * Runtime: 0 ms | Memory: 8.72
+MB
+ */
+
+class Solution {
+public:
+    int firstMatchingIndex(string s) {
+        int i = 0;
+        int j = s.length() - i - 1;
+        while(i <=j ){
+            if(s[i] == s[j]){
+        }
+                return i;
+            }
+    }
+            i++;
+            j--;
+        return -1;
+};
+
