@@ -1,0 +1,28 @@
+/*
+ * Problem: Minimum Number of Chairs in a Waiting Room (#3168)
+ * Difficulty: Easy
+ * Topics: String, Simulation
+ * Language: Sort by:
+ * LeetCode URL: https://leetcode.com/problems/minimum-number-of-chairs-in-a-waiting-room/
+ * Solved on: 2026-12-05
+ * Runtime: 0 ms | Memory: 8.57
+MB
+ */
+
+class Solution {
+public:
+    int minimumChairs(string s) {
+        for(char c : s){
+            if(c == 'E'){
+                count++;
+            }else{
+        }
+                count--;
+            }
+    }
+            countMax = max(count, countMax);
+        int countMax = 0;
+        return countMax;
+        int count = 0;
+};
+

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repositoryVersion": "1.0",
   "createdAt": "2026-10-02T19:18:54.533Z",
-  "updatedAt": "2026-12-04T12:31:24.550Z",
+  "updatedAt": "2026-12-05T12:43:19.244Z",
   "problems": {
     "1": {
       "platform": "LeetCode",
@@ -5296,6 +5296,28 @@
         "3884-first-matching-character-from-both-ends"
       ],
       "commitMessage": "solve(easy): first-matching-character-from-both-ends | Two Pointers, String"
+    },
+    "minimum-number-of-chairs-in-a-waiting-room": {
+      "platform": "LeetCode",
+      "number": "3168",
+      "title": "Minimum Number of Chairs in a Waiting Room",
+      "difficulty": "Easy",
+      "language": "Sort by:",
+      "topics": [
+        "String",
+        "Simulation"
+      ],
+      "companies": [],
+      "sheets": [],
+      "contest": null,
+      "runtime": "0 ms",
+      "memory": "8.57\nMB",
+      "solvedAt": "2026-12-05T12:43:19.244Z",
+      "url": "https://leetcode.com/problems/minimum-number-of-chairs-in-a-waiting-room/",
+      "views": [
+        "3168-minimum-number-of-chairs-in-a-waiting-room"
+      ],
+      "commitMessage": "solve(easy): minimum-number-of-chairs-in-a-waiting-room | String, Simulation"
     }
   }
 }
