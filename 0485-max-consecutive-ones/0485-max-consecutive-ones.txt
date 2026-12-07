@@ -5,23 +5,24 @@
  * Language: Sort by:
  * LeetCode URL: https://leetcode.com/problems/max-consecutive-ones/
  * Solved on: 2026-12-07
- * Runtime: 0 ms | Memory: null
+ * Runtime: 0 ms | Memory: 50.03
+MB
  */
 
 class Solution {
 public:
     int findMaxConsecutiveOnes(vector<int>& nums) {
-        int count = 1;
-        int maxCount = 1;
-        for(int i = 0; i < nums.size()-1; i++){
-            if(nums[i] == 1 && nums[i+1] == nums[i]){
+        int count = 0;
+        int maxCount = 0;
+        for(int i = 0; i < nums.size(); i++){
+            if(nums[i] == 1){
         }
                 count++;
-            }else{
-            maxCount = max(count, maxCount);
-        return maxCount;
-                count = 1;
+                count = 0;
             }
+            }else{
+        return maxCount;
     }
+                maxCount = max(count, maxCount);
 };
 
