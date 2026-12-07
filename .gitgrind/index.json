@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repositoryVersion": "1.0",
   "createdAt": "2026-10-02T19:18:54.533Z",
-  "updatedAt": "2026-12-06T09:23:02.331Z",
+  "updatedAt": "2026-12-07T12:11:34.693Z",
   "problems": {
     "1": {
       "platform": "LeetCode",
@@ -5339,6 +5339,27 @@
         "1446-consecutive-characters"
       ],
       "commitMessage": "solve(easy): consecutive-characters | String"
+    },
+    "max-consecutive-ones": {
+      "platform": "LeetCode",
+      "number": "485",
+      "title": "Max Consecutive Ones",
+      "difficulty": "Easy",
+      "language": "Sort by:",
+      "topics": [
+        "Array"
+      ],
+      "companies": [],
+      "sheets": [],
+      "contest": null,
+      "runtime": "0 ms",
+      "memory": null,
+      "solvedAt": "2026-12-07T12:11:34.693Z",
+      "url": "https://leetcode.com/problems/max-consecutive-ones/",
+      "views": [
+        "0485-max-consecutive-ones"
+      ],
+      "commitMessage": "solve(easy): max-consecutive-ones | Array"
     }
   }
 }
