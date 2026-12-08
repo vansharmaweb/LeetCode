@@ -1,0 +1,25 @@
+/*
+ * Problem: Minimum Distance to the Target Element (#1848)
+ * Difficulty: Easy
+ * Topics: Array
+ * Language: Sort by:
+ * LeetCode URL: https://leetcode.com/problems/minimum-distance-to-the-target-element/
+ * Solved on: 2026-12-08
+ * Runtime: 0 ms | Memory: 13.21
+MB
+ */
+
+class Solution {
+public:
+    int getMinDistance(vector<int>& nums, int target, int start) {
+        int idx = INT_MAX;
+            if(nums[i] == target){
+            }
+        }
+    }
+        for(int i = 0; i < nums.size(); i++){
+        return idx;
+                idx = min(idx, num);
+                int num = abs(i - start);
+};
+

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repositoryVersion": "1.0",
   "createdAt": "2026-10-02T19:18:54.533Z",
-  "updatedAt": "2026-12-07T12:19:11.027Z",
+  "updatedAt": "2026-12-08T12:48:26.903Z",
   "problems": {
     "1": {
       "platform": "LeetCode",
@@ -5360,6 +5360,27 @@
         "0485-max-consecutive-ones"
       ],
       "commitMessage": "solve(easy): max-consecutive-ones | Array"
+    },
+    "minimum-distance-to-the-target-element": {
+      "platform": "LeetCode",
+      "number": "1848",
+      "title": "Minimum Distance to the Target Element",
+      "difficulty": "Easy",
+      "language": "Sort by:",
+      "topics": [
+        "Array"
+      ],
+      "companies": [],
+      "sheets": [],
+      "contest": null,
+      "runtime": "0 ms",
+      "memory": "13.21\nMB",
+      "solvedAt": "2026-12-08T12:48:26.903Z",
+      "url": "https://leetcode.com/problems/minimum-distance-to-the-target-element/",
+      "views": [
+        "1848-minimum-distance-to-the-target-element"
+      ],
+      "commitMessage": "solve(easy): minimum-distance-to-the-target-element | Array"
     }
   }
 }
