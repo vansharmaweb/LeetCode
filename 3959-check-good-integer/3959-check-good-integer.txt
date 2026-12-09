@@ -1,0 +1,26 @@
+/*
+ * Problem: Check Good Integer (#3959)
+ * Difficulty: Easy
+ * Topics: Math, Simulation
+ * Language: Sort by:
+ * LeetCode URL: https://leetcode.com/problems/check-good-integer/
+ * Solved on: 2026-12-09
+ * Runtime: 0 ms | Memory: 7.66
+MB
+ */
+
+class Solution {
+public:
+    bool checkGoodInteger(int n) {
+        long digSum = 0;
+        long sqSum = 0;
+        while(n > 0){
+            digSum += d;
+        }
+    }
+            sqSum += d * d;
+        return (sqSum - digSum) >= 50; 
+            n /= 10;
+            int d = n % 10;
+};
+

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repositoryVersion": "1.0",
   "createdAt": "2026-10-02T19:18:54.533Z",
-  "updatedAt": "2026-12-08T12:48:26.903Z",
+  "updatedAt": "2026-12-09T17:24:35.377Z",
   "problems": {
     "1": {
       "platform": "LeetCode",
@@ -5381,6 +5381,28 @@
         "1848-minimum-distance-to-the-target-element"
       ],
       "commitMessage": "solve(easy): minimum-distance-to-the-target-element | Array"
+    },
+    "check-good-integer": {
+      "platform": "LeetCode",
+      "number": "3959",
+      "title": "Check Good Integer",
+      "difficulty": "Easy",
+      "language": "Sort by:",
+      "topics": [
+        "Math",
+        "Simulation"
+      ],
+      "companies": [],
+      "sheets": [],
+      "contest": null,
+      "runtime": "0 ms",
+      "memory": "7.66\nMB",
+      "solvedAt": "2026-12-09T17:24:35.377Z",
+      "url": "https://leetcode.com/problems/check-good-integer/",
+      "views": [
+        "3959-check-good-integer"
+      ],
+      "commitMessage": "solve(easy): check-good-integer | Math, Simulation"
     }
   }
 }

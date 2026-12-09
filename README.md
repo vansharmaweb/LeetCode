@@ -2,7 +2,7 @@
 
 A collection of LeetCode questions to ace the coding interview! - Created using [GitGrind](https://github.com/GitGrindHQ/gitgrind)
 
-![Total Solved](https://img.shields.io/badge/Solved-234-blue?style=flat-square) ![Easy](https://img.shields.io/badge/Easy-166-22c55e?style=flat-square) ![Medium](https://img.shields.io/badge/Medium-67-eab308?style=flat-square) ![Hard](https://img.shields.io/badge/Hard-1-ef4444?style=flat-square)
+![Total Solved](https://img.shields.io/badge/Solved-235-blue?style=flat-square) ![Easy](https://img.shields.io/badge/Easy-167-22c55e?style=flat-square) ![Medium](https://img.shields.io/badge/Medium-67-eab308?style=flat-square) ![Hard](https://img.shields.io/badge/Hard-1-ef4444?style=flat-square)
 
 ## LeetCode Topics
 
@@ -523,6 +523,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3870-count-commas-in-range](https://github.com/vansharmaweb/LeetCode/tree/main/3870-count-commas-in-range) |
 | [3895-count-digit-appearances](https://github.com/vansharmaweb/LeetCode/tree/main/3895-count-digit-appearances) |
 | [3918-sum-of-primes-between-number-and-its-reverse](https://github.com/vansharmaweb/LeetCode/tree/main/3918-sum-of-primes-between-number-and-its-reverse) |
+| [3959-check-good-integer](https://github.com/vansharmaweb/LeetCode/tree/main/3959-check-good-integer) |
 
 ### Matrix
 
@@ -687,6 +688,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/vansharmaweb/LeetCode/tree/main/3688-bitwise-or-of-even-numbers-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/vansharmaweb/LeetCode/tree/main/3842-toggle-light-bulbs) |
 | [3921-score-validator](https://github.com/vansharmaweb/LeetCode/tree/main/3921-score-validator) |
+| [3959-check-good-integer](https://github.com/vansharmaweb/LeetCode/tree/main/3959-check-good-integer) |
 
 ### Sliding Window
 
