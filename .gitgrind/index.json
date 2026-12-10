@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repositoryVersion": "1.0",
   "createdAt": "2026-10-02T19:18:54.533Z",
-  "updatedAt": "2026-12-09T17:24:35.377Z",
+  "updatedAt": "2026-12-10T08:54:19.819Z",
   "problems": {
     "1": {
       "platform": "LeetCode",
@@ -5403,6 +5403,27 @@
         "3959-check-good-integer"
       ],
       "commitMessage": "solve(easy): check-good-integer | Math, Simulation"
+    },
+    "remove-trailing-zeros-from-a-string": {
+      "platform": "LeetCode",
+      "number": "2710",
+      "title": "Remove Trailing Zeros From a String",
+      "difficulty": "Easy",
+      "language": "Sort by:",
+      "topics": [
+        "String"
+      ],
+      "companies": [],
+      "sheets": [],
+      "contest": null,
+      "runtime": "0 ms",
+      "memory": "12.17\nMB",
+      "solvedAt": "2026-12-10T08:54:19.819Z",
+      "url": "https://leetcode.com/problems/remove-trailing-zeros-from-a-string/",
+      "views": [
+        "2710-remove-trailing-zeros-from-a-string"
+      ],
+      "commitMessage": "solve(easy): remove-trailing-zeros-from-a-string | String"
     }
   }
 }

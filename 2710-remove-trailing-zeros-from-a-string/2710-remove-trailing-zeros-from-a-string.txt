@@ -1,0 +1,28 @@
+/*
+ * Problem: Remove Trailing Zeros From a String (#2710)
+ * Difficulty: Easy
+ * Topics: String
+ * Language: Sort by:
+ * LeetCode URL: https://leetcode.com/problems/remove-trailing-zeros-from-a-string/
+ * Solved on: 2026-12-10
+ * Runtime: 0 ms | Memory: 12.17
+MB
+ */
+
+                break;
+            }else{
+        }
+                l++;
+            }
+
+        string s = "";
+        for(int i = 0; i < num.length() - l; i++){
+            s += num[i];
+        int l = 0;
+        for(int i = num.length()-1; i >= 0; i--){
+            if(num[i] != '0'){
+    string removeTrailingZeros(string num) {
+        
+class Solution {
+public:
+
