@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repositoryVersion": "1.0",
   "createdAt": "2026-10-02T19:18:54.533Z",
-  "updatedAt": "2026-12-10T08:54:19.819Z",
+  "updatedAt": "2026-12-10T08:57:26.077Z",
   "problems": {
     "1": {
       "platform": "LeetCode",
@@ -5417,8 +5417,8 @@
       "sheets": [],
       "contest": null,
       "runtime": "0 ms",
-      "memory": "12.17\nMB",
-      "solvedAt": "2026-12-10T08:54:19.819Z",
+      "memory": "11.70\nMB",
+      "solvedAt": "2026-12-10T08:57:26.077Z",
       "url": "https://leetcode.com/problems/remove-trailing-zeros-from-a-string/",
       "views": [
         "2710-remove-trailing-zeros-from-a-string"
