@@ -1,0 +1,22 @@
+/*
+ * Problem: Mean of Array After Removing Some Elements (#1619)
+ * Difficulty: Easy
+ * Topics: Array, Sorting
+ * Language: Sort by:
+ * LeetCode URL: https://leetcode.com/problems/mean-of-array-after-removing-some-elements/
+ * Solved on: 2026-12-11
+ * Runtime: 0 ms | Memory: 13.18
+MB
+ */
+
+class Solution {
+public:
+    double trimMean(vector<int>& arr) {
+        sort(arr.begin(), arr.end());
+        int l = arr.size() * 5/100;
+        double sum = accumulate(arr.begin()+l, arr.end()-l, 0.0);
+        double mean = sum/(arr.size()-(l*2));
+        return mean;
+    }
+};
+

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repositoryVersion": "1.0",
   "createdAt": "2026-10-02T19:18:54.533Z",
-  "updatedAt": "2026-12-10T08:57:26.077Z",
+  "updatedAt": "2026-12-11T16:07:57.112Z",
   "problems": {
     "1": {
       "platform": "LeetCode",
@@ -5424,6 +5424,28 @@
         "2710-remove-trailing-zeros-from-a-string"
       ],
       "commitMessage": "solve(easy): remove-trailing-zeros-from-a-string | String"
+    },
+    "mean-of-array-after-removing-some-elements": {
+      "platform": "LeetCode",
+      "number": "1619",
+      "title": "Mean of Array After Removing Some Elements",
+      "difficulty": "Easy",
+      "language": "Sort by:",
+      "topics": [
+        "Array",
+        "Sorting"
+      ],
+      "companies": [],
+      "sheets": [],
+      "contest": null,
+      "runtime": "0 ms",
+      "memory": "13.18\nMB",
+      "solvedAt": "2026-12-11T16:07:57.112Z",
+      "url": "https://leetcode.com/problems/mean-of-array-after-removing-some-elements/",
+      "views": [
+        "1619-mean-of-array-after-removing-some-elements"
+      ],
+      "commitMessage": "solve(easy): mean-of-array-after-removing-some-elements | Array, Sorting"
     }
   }
 }
