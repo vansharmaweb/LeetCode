@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repositoryVersion": "1.0",
   "createdAt": "2026-10-02T19:18:54.533Z",
-  "updatedAt": "2026-12-12T04:26:13.106Z",
+  "updatedAt": "2026-12-12T04:49:46.002Z",
   "problems": {
     "1": {
       "platform": "LeetCode",
@@ -5462,8 +5462,8 @@
       "sheets": [],
       "contest": null,
       "runtime": "0 ms",
-      "memory": null,
-      "solvedAt": "2026-12-12T04:26:13.106Z",
+      "memory": "8.70\nMB",
+      "solvedAt": "2026-12-12T04:49:46.002Z",
       "url": "https://leetcode.com/problems/sum-of-compatible-numbers-in-range-i/",
       "views": [
         "3954-sum-of-compatible-numbers-in-range-i"
