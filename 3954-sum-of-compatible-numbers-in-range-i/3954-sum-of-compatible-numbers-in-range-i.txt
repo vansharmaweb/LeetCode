@@ -1,0 +1,25 @@
+/*
+ * Problem: Sum of Compatible Numbers in Range I (#3954)
+ * Difficulty: Easy
+ * Topics: Dynamic Programming, Bit Manipulation, Enumeration
+ * Language: Sort by:
+ * LeetCode URL: https://leetcode.com/problems/sum-of-compatible-numbers-in-range-i/
+ * Solved on: 2026-12-12
+ * Runtime: 0 ms | Memory: null
+ */
+
+class Solution {
+public:
+    int sumOfGoodIntegers(int n, int k) {
+        int sum = 0;
+        int i = 1;
+        while(abs(n - i) <= k){
+            if((n & i) == 0){
+        }
+                sum += i;
+            }
+    }
+            i++;
+        return sum;
+};
+

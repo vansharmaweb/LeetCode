@@ -2,7 +2,7 @@
 
 A collection of LeetCode questions to ace the coding interview! - Created using [GitGrind](https://github.com/GitGrindHQ/gitgrind)
 
-![Total Solved](https://img.shields.io/badge/Solved-237-blue?style=flat-square) ![Easy](https://img.shields.io/badge/Easy-169-22c55e?style=flat-square) ![Medium](https://img.shields.io/badge/Medium-67-eab308?style=flat-square) ![Hard](https://img.shields.io/badge/Hard-1-ef4444?style=flat-square)
+![Total Solved](https://img.shields.io/badge/Solved-238-blue?style=flat-square) ![Easy](https://img.shields.io/badge/Easy-170-22c55e?style=flat-square) ![Medium](https://img.shields.io/badge/Medium-67-eab308?style=flat-square) ![Hard](https://img.shields.io/badge/Hard-1-ef4444?style=flat-square)
 
 ## LeetCode Topics
 
@@ -176,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2351-first-letter-to-appear-twice](https://github.com/vansharmaweb/LeetCode/tree/main/2351-first-letter-to-appear-twice) |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/vansharmaweb/LeetCode/tree/main/3688-bitwise-or-of-even-numbers-in-an-array) |
 | [3950-exactly-one-consecutive-set-bits-pair](https://github.com/vansharmaweb/LeetCode/tree/main/3950-exactly-one-consecutive-set-bits-pair) |
+| [3954-sum-of-compatible-numbers-in-range-i](https://github.com/vansharmaweb/LeetCode/tree/main/3954-sum-of-compatible-numbers-in-range-i) |
 
 ### Boyer–Moore Majority Vote Algorithm
 
@@ -314,6 +315,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1137-n-th-tribonacci-number](https://github.com/vansharmaweb/LeetCode/tree/main/1137-n-th-tribonacci-number) |
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/vansharmaweb/LeetCode/tree/main/1653-minimum-deletions-to-make-string-balanced) |
 | [2957-remove-adjacent-almost-equal-characters](https://github.com/vansharmaweb/LeetCode/tree/main/2957-remove-adjacent-almost-equal-characters) |
+| [3954-sum-of-compatible-numbers-in-range-i](https://github.com/vansharmaweb/LeetCode/tree/main/3954-sum-of-compatible-numbers-in-range-i) |
 
 ### Enumeration
 
@@ -321,6 +323,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | --- |
 | [1952-three-divisors](https://github.com/vansharmaweb/LeetCode/tree/main/1952-three-divisors) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/vansharmaweb/LeetCode/tree/main/2778-sum-of-squares-of-special-elements) |
+| [3954-sum-of-compatible-numbers-in-range-i](https://github.com/vansharmaweb/LeetCode/tree/main/3954-sum-of-compatible-numbers-in-range-i) |
 
 ### Euclidean Algorithm
 

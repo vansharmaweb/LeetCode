@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repositoryVersion": "1.0",
   "createdAt": "2026-10-02T19:18:54.533Z",
-  "updatedAt": "2026-12-11T16:07:57.112Z",
+  "updatedAt": "2026-12-12T04:26:13.106Z",
   "problems": {
     "1": {
       "platform": "LeetCode",
@@ -5446,6 +5446,29 @@
         "1619-mean-of-array-after-removing-some-elements"
       ],
       "commitMessage": "solve(easy): mean-of-array-after-removing-some-elements | Array, Sorting"
+    },
+    "sum-of-compatible-numbers-in-range-i": {
+      "platform": "LeetCode",
+      "number": "3954",
+      "title": "Sum of Compatible Numbers in Range I",
+      "difficulty": "Easy",
+      "language": "Sort by:",
+      "topics": [
+        "Dynamic Programming",
+        "Bit Manipulation",
+        "Enumeration"
+      ],
+      "companies": [],
+      "sheets": [],
+      "contest": null,
+      "runtime": "0 ms",
+      "memory": null,
+      "solvedAt": "2026-12-12T04:26:13.106Z",
+      "url": "https://leetcode.com/problems/sum-of-compatible-numbers-in-range-i/",
+      "views": [
+        "3954-sum-of-compatible-numbers-in-range-i"
+      ],
+      "commitMessage": "solve(easy): sum-of-compatible-numbers-in-range-i | Dynamic Programming, Bit Manipulation"
     }
   }
 }
