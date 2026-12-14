@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repositoryVersion": "1.0",
   "createdAt": "2026-10-02T19:18:54.533Z",
-  "updatedAt": "2026-12-12T04:49:46.002Z",
+  "updatedAt": "2026-12-14T09:12:09.221Z",
   "problems": {
     "1": {
       "platform": "LeetCode",
@@ -1177,9 +1177,9 @@
         "NeetCode 150"
       ],
       "contest": null,
-      "runtime": "15 ms",
-      "memory": "25.1 MB",
-      "solvedAt": "2026-10-02T19:58:14.922Z",
+      "runtime": null,
+      "memory": null,
+      "solvedAt": "2026-12-14T09:12:09.221Z",
       "url": "https://leetcode.com/problems/group-anagrams/",
       "views": [
         "0049-group-anagrams"
