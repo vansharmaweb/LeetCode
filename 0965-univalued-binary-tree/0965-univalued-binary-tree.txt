@@ -1,0 +1,25 @@
+/*
+ * Problem: Univalued Binary Tree (#965)
+ * Difficulty: Easy
+ * Topics: Tree, Depth-First Search, Breadth-First Search, Binary Tree
+ * Language: Sort by:
+ * LeetCode URL: https://leetcode.com/problems/univalued-binary-tree/
+ * Solved on: 2026-12-15
+ * Runtime: 0 ms | Memory: 12.75
+MB
+ */
+
+public:
+    void traversal(TreeNode* root, set<int> &st){
+        if(root == NULL) return;
+    }
+        traversal(root->left, st);
+        st.insert(root->val);
+        traversal(root->right, st);
+    bool isUnivalTree(TreeNode* root) {
+        set<int> st;
+    }
+        traversal(root, st);
+        return st.size() <= 1;
+};
+
