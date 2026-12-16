@@ -13,13 +13,13 @@ public:
     int commonFactors(int a, int b) {
         int i = 2;
         int num = 1;
-        for(int i = 2; i <= max(a, b); i++){
-        return num;
-
+        for(int i = 2; i <= min(a, b); i++){
             if(a % i == 0 && b % i == 0){
-        }
                 num++;
             }
+        }
+        return num;
+
     }
 };
 
