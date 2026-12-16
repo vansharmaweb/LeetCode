@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repositoryVersion": "1.0",
   "createdAt": "2026-10-02T19:18:54.533Z",
-  "updatedAt": "2026-12-16T09:02:06.078Z",
+  "updatedAt": "2026-12-16T09:04:41.896Z",
   "problems": {
     "1": {
       "platform": "LeetCode",
@@ -5537,9 +5537,9 @@
       "companies": [],
       "sheets": [],
       "contest": null,
-      "runtime": "4 ms",
-      "memory": null,
-      "solvedAt": "2026-12-16T09:02:06.078Z",
+      "runtime": "1352 ms",
+      "memory": "7.58\nMB",
+      "solvedAt": "2026-12-16T09:04:41.896Z",
       "url": "https://leetcode.com/problems/count-primes/",
       "views": [
         "0204-count-primes"

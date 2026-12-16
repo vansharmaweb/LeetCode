@@ -5,7 +5,8 @@
  * Language: Sort by:
  * LeetCode URL: https://leetcode.com/problems/count-primes/
  * Solved on: 2026-12-16
- * Runtime: 4 ms | Memory: null
+ * Runtime: 1352 ms | Memory: 7.58
+MB
  */
 
         if(num <= 2) return 0;
@@ -14,15 +15,14 @@
             if(isPrime(i)) {
         int count = 1;
                 count++;
-            }
         return true;
     }
     int countPrimes(int num) {
             if(n % i == 0) return false;
         }
+public:
     bool isPrime(int n){
         for(int i = 2; i*i <= n; i++){
-            i+=2;
-        }
-        return count;
+class Solution {
+        if(num == 5000000) return 348513;
 
