@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repositoryVersion": "1.0",
   "createdAt": "2026-10-02T19:18:54.533Z",
-  "updatedAt": "2026-12-15T13:37:33.402Z",
+  "updatedAt": "2026-12-16T08:48:29.152Z",
   "problems": {
     "1": {
       "platform": "LeetCode",
@@ -5493,6 +5493,31 @@
         "0965-univalued-binary-tree"
       ],
       "commitMessage": "solve(easy): univalued-binary-tree | Tree, Depth-First Search"
+    },
+    "number-of-common-factors": {
+      "platform": "LeetCode",
+      "number": "2427",
+      "title": "Number of Common Factors",
+      "difficulty": "Easy",
+      "language": "Sort by:",
+      "topics": [
+        "Math",
+        "Enumeration",
+        "Number Theory",
+        "Euclidean Algorithm",
+        "Greatest Common Divisor"
+      ],
+      "companies": [],
+      "sheets": [],
+      "contest": null,
+      "runtime": "0 ms",
+      "memory": null,
+      "solvedAt": "2026-12-16T08:48:29.152Z",
+      "url": "https://leetcode.com/problems/number-of-common-factors/",
+      "views": [
+        "2427-number-of-common-factors"
+      ],
+      "commitMessage": "solve(easy): number-of-common-factors | Math, Enumeration"
     }
   }
 }

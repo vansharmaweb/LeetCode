@@ -1,0 +1,25 @@
+/*
+ * Problem: Number of Common Factors (#2427)
+ * Difficulty: Easy
+ * Topics: Math, Enumeration, Number Theory, Euclidean Algorithm, Greatest Common Divisor
+ * Language: Sort by:
+ * LeetCode URL: https://leetcode.com/problems/number-of-common-factors/
+ * Solved on: 2026-12-16
+ * Runtime: 0 ms | Memory: null
+ */
+
+class Solution {
+public:
+    int commonFactors(int a, int b) {
+        int i = 2;
+        int num = 1;
+        for(int i = 2; i <= max(a, b); i++){
+        return num;
+
+            if(a % i == 0 && b % i == 0){
+        }
+                num++;
+            }
+    }
+};
+

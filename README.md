@@ -2,7 +2,7 @@
 
 A collection of LeetCode questions to ace the coding interview! - Created using [GitGrind](https://github.com/GitGrindHQ/gitgrind)
 
-![Total Solved](https://img.shields.io/badge/Solved-239-blue?style=flat-square) ![Easy](https://img.shields.io/badge/Easy-171-22c55e?style=flat-square) ![Medium](https://img.shields.io/badge/Medium-67-eab308?style=flat-square) ![Hard](https://img.shields.io/badge/Hard-1-ef4444?style=flat-square)
+![Total Solved](https://img.shields.io/badge/Solved-240-blue?style=flat-square) ![Easy](https://img.shields.io/badge/Easy-172-22c55e?style=flat-square) ![Medium](https://img.shields.io/badge/Medium-67-eab308?style=flat-square) ![Hard](https://img.shields.io/badge/Hard-1-ef4444?style=flat-square)
 
 ## LeetCode Topics
 
@@ -325,6 +325,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | --- |
 | [1952-three-divisors](https://github.com/vansharmaweb/LeetCode/tree/main/1952-three-divisors) |
+| [2427-number-of-common-factors](https://github.com/vansharmaweb/LeetCode/tree/main/2427-number-of-common-factors) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/vansharmaweb/LeetCode/tree/main/2778-sum-of-squares-of-special-elements) |
 | [3954-sum-of-compatible-numbers-in-range-i](https://github.com/vansharmaweb/LeetCode/tree/main/3954-sum-of-compatible-numbers-in-range-i) |
 
@@ -333,6 +334,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | --- |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/vansharmaweb/LeetCode/tree/main/1979-find-greatest-common-divisor-of-array) |
+| [2427-number-of-common-factors](https://github.com/vansharmaweb/LeetCode/tree/main/2427-number-of-common-factors) |
 
 ### Floyd's Cycle Finding Algorithm
 
@@ -360,6 +362,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | --- |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/vansharmaweb/LeetCode/tree/main/1979-find-greatest-common-divisor-of-array) |
+| [2427-number-of-common-factors](https://github.com/vansharmaweb/LeetCode/tree/main/2427-number-of-common-factors) |
 
 ### Greedy
 
@@ -509,6 +512,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2221-find-triangular-sum-of-an-array](https://github.com/vansharmaweb/LeetCode/tree/main/2221-find-triangular-sum-of-an-array) |
 | [2235-add-two-integers](https://github.com/vansharmaweb/LeetCode/tree/main/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/vansharmaweb/LeetCode/tree/main/2413-smallest-even-multiple) |
+| [2427-number-of-common-factors](https://github.com/vansharmaweb/LeetCode/tree/main/2427-number-of-common-factors) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/vansharmaweb/LeetCode/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [2469-convert-the-temperature](https://github.com/vansharmaweb/LeetCode/tree/main/2469-convert-the-temperature) |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/vansharmaweb/LeetCode/tree/main/2481-minimum-cuts-to-divide-a-circle) |
@@ -588,6 +592,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1979-find-greatest-common-divisor-of-array](https://github.com/vansharmaweb/LeetCode/tree/main/1979-find-greatest-common-divisor-of-array) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/vansharmaweb/LeetCode/tree/main/2221-find-triangular-sum-of-an-array) |
 | [2413-smallest-even-multiple](https://github.com/vansharmaweb/LeetCode/tree/main/2413-smallest-even-multiple) |
+| [2427-number-of-common-factors](https://github.com/vansharmaweb/LeetCode/tree/main/2427-number-of-common-factors) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/vansharmaweb/LeetCode/tree/main/2807-insert-greatest-common-divisors-in-linked-list) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/vansharmaweb/LeetCode/tree/main/3658-gcd-of-odd-and-even-sums) |
 | [3918-sum-of-primes-between-number-and-its-reverse](https://github.com/vansharmaweb/LeetCode/tree/main/3918-sum-of-primes-between-number-and-its-reverse) |
