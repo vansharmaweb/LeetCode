@@ -1,0 +1,27 @@
+/*
+ * Problem: Count Primes (#204)
+ * Difficulty: Medium
+ * Topics: Array, Math, Enumeration, Number Theory, Primality Test, Sieve Theory, Prime Number Sieve
+ * Language: Sort by:
+ * LeetCode URL: https://leetcode.com/problems/count-primes/
+ * Solved on: 2026-12-16
+ * Runtime: 0 ms | Memory: null
+ */
+
+    }
+    int countPrimes(int num) {
+        if(num <= 2) return 0;
+        int i = 3;
+        while(i < num){
+            if(isPrime(i)) count++;
+        }
+        int count = 1;
+        return count;
+        return true;
+            if(n % i == 0) return false;
+        }
+    bool isPrime(int n){
+        for(int i = 2; i < n; i++){
+    }
+};
+

@@ -2,7 +2,7 @@
 
 A collection of LeetCode questions to ace the coding interview! - Created using [GitGrind](https://github.com/GitGrindHQ/gitgrind)
 
-![Total Solved](https://img.shields.io/badge/Solved-240-blue?style=flat-square) ![Easy](https://img.shields.io/badge/Easy-172-22c55e?style=flat-square) ![Medium](https://img.shields.io/badge/Medium-67-eab308?style=flat-square) ![Hard](https://img.shields.io/badge/Hard-1-ef4444?style=flat-square)
+![Total Solved](https://img.shields.io/badge/Solved-241-blue?style=flat-square) ![Easy](https://img.shields.io/badge/Easy-172-22c55e?style=flat-square) ![Medium](https://img.shields.io/badge/Medium-68-eab308?style=flat-square) ![Hard](https://img.shields.io/badge/Hard-1-ef4444?style=flat-square)
 
 ## LeetCode Topics
 
@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vansharmaweb/LeetCode/tree/main/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/vansharmaweb/LeetCode/tree/main/0169-majority-element) |
 | [0189-rotate-array](https://github.com/vansharmaweb/LeetCode/tree/main/0189-rotate-array) |
+| [0204-count-primes](https://github.com/vansharmaweb/LeetCode/tree/main/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/vansharmaweb/LeetCode/tree/main/0209-minimum-size-subarray-sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/vansharmaweb/LeetCode/tree/main/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/vansharmaweb/LeetCode/tree/main/0217-contains-duplicate) |
@@ -324,6 +325,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 |  |
 | --- |
+| [0204-count-primes](https://github.com/vansharmaweb/LeetCode/tree/main/0204-count-primes) |
 | [1952-three-divisors](https://github.com/vansharmaweb/LeetCode/tree/main/1952-three-divisors) |
 | [2427-number-of-common-factors](https://github.com/vansharmaweb/LeetCode/tree/main/2427-number-of-common-factors) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/vansharmaweb/LeetCode/tree/main/2778-sum-of-squares-of-special-elements) |
@@ -486,6 +488,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/vansharmaweb/LeetCode/tree/main/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/vansharmaweb/LeetCode/tree/main/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/vansharmaweb/LeetCode/tree/main/0189-rotate-array) |
+| [0204-count-primes](https://github.com/vansharmaweb/LeetCode/tree/main/0204-count-primes) |
 | [0231-power-of-two](https://github.com/vansharmaweb/LeetCode/tree/main/0231-power-of-two) |
 | [0258-add-digits](https://github.com/vansharmaweb/LeetCode/tree/main/0258-add-digits) |
 | [0268-missing-number](https://github.com/vansharmaweb/LeetCode/tree/main/0268-missing-number) |
@@ -587,6 +590,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 |  |
 | --- |
+| [0204-count-primes](https://github.com/vansharmaweb/LeetCode/tree/main/0204-count-primes) |
 | [0258-add-digits](https://github.com/vansharmaweb/LeetCode/tree/main/0258-add-digits) |
 | [1952-three-divisors](https://github.com/vansharmaweb/LeetCode/tree/main/1952-three-divisors) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/vansharmaweb/LeetCode/tree/main/1979-find-greatest-common-divisor-of-array) |
@@ -622,11 +626,23 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1991-find-the-middle-index-in-array](https://github.com/vansharmaweb/LeetCode/tree/main/1991-find-the-middle-index-in-array) |
 | [2574-left-and-right-sum-differences](https://github.com/vansharmaweb/LeetCode/tree/main/2574-left-and-right-sum-differences) |
 
+### Primality Test
+
+|  |
+| --- |
+| [0204-count-primes](https://github.com/vansharmaweb/LeetCode/tree/main/0204-count-primes) |
+
 ### Prime Factorization
 
 |  |
 | --- |
 | [1952-three-divisors](https://github.com/vansharmaweb/LeetCode/tree/main/1952-three-divisors) |
+
+### Prime Number Sieve
+
+|  |
+| --- |
+| [0204-count-primes](https://github.com/vansharmaweb/LeetCode/tree/main/0204-count-primes) |
 
 ### Queue
 
@@ -671,6 +687,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 |  |
 | --- |
+| [0204-count-primes](https://github.com/vansharmaweb/LeetCode/tree/main/0204-count-primes) |
 | [1952-three-divisors](https://github.com/vansharmaweb/LeetCode/tree/main/1952-three-divisors) |
 
 ### Simulation

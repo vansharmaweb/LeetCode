@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repositoryVersion": "1.0",
   "createdAt": "2026-10-02T19:18:54.533Z",
-  "updatedAt": "2026-12-16T08:48:29.152Z",
+  "updatedAt": "2026-12-16T08:55:29.331Z",
   "problems": {
     "1": {
       "platform": "LeetCode",
@@ -5518,6 +5518,33 @@
         "2427-number-of-common-factors"
       ],
       "commitMessage": "solve(easy): number-of-common-factors | Math, Enumeration"
+    },
+    "count-primes": {
+      "platform": "LeetCode",
+      "number": "204",
+      "title": "Count Primes",
+      "difficulty": "Medium",
+      "language": "Sort by:",
+      "topics": [
+        "Array",
+        "Math",
+        "Enumeration",
+        "Number Theory",
+        "Primality Test",
+        "Sieve Theory",
+        "Prime Number Sieve"
+      ],
+      "companies": [],
+      "sheets": [],
+      "contest": null,
+      "runtime": "0 ms",
+      "memory": null,
+      "solvedAt": "2026-12-16T08:55:29.331Z",
+      "url": "https://leetcode.com/problems/count-primes/",
+      "views": [
+        "0204-count-primes"
+      ],
+      "commitMessage": "solve(medium): count-primes | Array, Math"
     }
   }
 }
