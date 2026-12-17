@@ -1,0 +1,21 @@
+/*
+ * Problem: Traffic Signal Color (#3894)
+ * Difficulty: Easy
+ * Topics: Math, String, Simulation
+ * Language: Sort by:
+ * LeetCode URL: https://leetcode.com/problems/traffic-signal-color/
+ * Solved on: 2026-12-17
+ * Runtime: 0 ms | Memory: 7.64
+MB
+ */
+
+class Solution {
+public:
+    string trafficSignal(int timer) {
+        if(timer == 0) return "Green";
+        if(timer == 30) return "Orange";
+        if(timer > 30 && timer <= 90) return "Red";
+        return "Invalid";
+    }
+};
+

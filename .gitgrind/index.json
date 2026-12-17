@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repositoryVersion": "1.0",
   "createdAt": "2026-10-02T19:18:54.533Z",
-  "updatedAt": "2026-12-16T09:05:21.444Z",
+  "updatedAt": "2026-12-17T13:55:30.811Z",
   "problems": {
     "1": {
       "platform": "LeetCode",
@@ -5545,6 +5545,29 @@
         "0204-count-primes"
       ],
       "commitMessage": "solve(medium): count-primes | Array, Math"
+    },
+    "traffic-signal-color": {
+      "platform": "LeetCode",
+      "number": "3894",
+      "title": "Traffic Signal Color",
+      "difficulty": "Easy",
+      "language": "Sort by:",
+      "topics": [
+        "Math",
+        "String",
+        "Simulation"
+      ],
+      "companies": [],
+      "sheets": [],
+      "contest": null,
+      "runtime": "0 ms",
+      "memory": "7.64\nMB",
+      "solvedAt": "2026-12-17T13:55:30.811Z",
+      "url": "https://leetcode.com/problems/traffic-signal-color/",
+      "views": [
+        "3894-traffic-signal-color"
+      ],
+      "commitMessage": "solve(easy): traffic-signal-color | Math, String"
     }
   }
 }
