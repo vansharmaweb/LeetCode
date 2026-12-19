@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repositoryVersion": "1.0",
   "createdAt": "2026-10-02T19:18:54.533Z",
-  "updatedAt": "2026-12-19T13:11:04.227Z",
+  "updatedAt": "2026-12-19T13:20:03.607Z",
   "problems": {
     "1": {
       "platform": "LeetCode",
@@ -5592,6 +5592,28 @@
         "2614-prime-in-diagonal"
       ],
       "commitMessage": "solve(easy): prime-in-diagonal | Array, Math"
+    },
+    "check-if-grid-satisfies-conditions": {
+      "platform": "LeetCode",
+      "number": "3142",
+      "title": "Check if Grid Satisfies Conditions",
+      "difficulty": "Easy",
+      "language": "Sort by:",
+      "topics": [
+        "Array",
+        "Matrix"
+      ],
+      "companies": [],
+      "sheets": [],
+      "contest": null,
+      "runtime": "0 ms",
+      "memory": "29.01\nMB",
+      "solvedAt": "2026-12-19T13:20:03.607Z",
+      "url": "https://leetcode.com/problems/check-if-grid-satisfies-conditions/",
+      "views": [
+        "3142-check-if-grid-satisfies-conditions"
+      ],
+      "commitMessage": "solve(easy): check-if-grid-satisfies-conditions | Array, Matrix"
     }
   }
 }
