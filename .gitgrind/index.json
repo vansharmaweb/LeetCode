@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repositoryVersion": "1.0",
   "createdAt": "2026-10-02T19:18:54.533Z",
-  "updatedAt": "2026-12-17T13:55:30.811Z",
+  "updatedAt": "2026-12-19T13:11:04.227Z",
   "problems": {
     "1": {
       "platform": "LeetCode",
@@ -5568,6 +5568,30 @@
         "3894-traffic-signal-color"
       ],
       "commitMessage": "solve(easy): traffic-signal-color | Math, String"
+    },
+    "prime-in-diagonal": {
+      "platform": "LeetCode",
+      "number": "2614",
+      "title": "Prime In Diagonal",
+      "difficulty": "Easy",
+      "language": "Sort by:",
+      "topics": [
+        "Array",
+        "Math",
+        "Matrix",
+        "Number Theory"
+      ],
+      "companies": [],
+      "sheets": [],
+      "contest": null,
+      "runtime": "0 ms",
+      "memory": "39.55\nMB",
+      "solvedAt": "2026-12-19T13:11:04.227Z",
+      "url": "https://leetcode.com/problems/prime-in-diagonal/",
+      "views": [
+        "2614-prime-in-diagonal"
+      ],
+      "commitMessage": "solve(easy): prime-in-diagonal | Array, Math"
     }
   }
 }
