@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repositoryVersion": "1.0",
   "createdAt": "2026-10-02T19:18:54.533Z",
-  "updatedAt": "2026-12-25T15:48:10.643Z",
+  "updatedAt": "2026-12-25T15:57:53.668Z",
   "problems": {
     "1": {
       "platform": "LeetCode",
@@ -5659,6 +5659,28 @@
         "2733-neither-minimum-nor-maximum"
       ],
       "commitMessage": "solve(easy): neither-minimum-nor-maximum | Array, Sorting"
+    },
+    "third-maximum-number": {
+      "platform": "LeetCode",
+      "number": "414",
+      "title": "Third Maximum Number",
+      "difficulty": "Easy",
+      "language": "Sort by:",
+      "topics": [
+        "Array",
+        "Sorting"
+      ],
+      "companies": [],
+      "sheets": [],
+      "contest": null,
+      "runtime": "0 ms",
+      "memory": null,
+      "solvedAt": "2026-12-25T15:57:53.668Z",
+      "url": "https://leetcode.com/problems/third-maximum-number/",
+      "views": [
+        "0414-third-maximum-number"
+      ],
+      "commitMessage": "solve(easy): third-maximum-number | Array, Sorting"
     }
   }
 }

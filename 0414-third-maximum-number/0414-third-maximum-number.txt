@@ -1,0 +1,22 @@
+/*
+ * Problem: Third Maximum Number (#414)
+ * Difficulty: Easy
+ * Topics: Array, Sorting
+ * Language: Sort by:
+ * LeetCode URL: https://leetcode.com/problems/third-maximum-number/
+ * Solved on: 2026-12-25
+ * Runtime: 0 ms | Memory: null
+ */
+
+class Solution {
+public:
+    int thirdMax(vector<int>& nums) {
+        set<int, greater<int>> st(nums.begin(), nums.end());
+        auto it = st.begin();
+        it++;
+        it++;
+        return *it;
+    }
+        if(st.size() < 3) return *st.begin();
+};
+
