@@ -5,11 +5,24 @@
  * Language: Sort by:
  * LeetCode URL: https://leetcode.com/problems/maximum-number-of-pairs-in-array/
  * Solved on: 2026-12-25
- * Runtime: 0 ms | Memory: 12.13
+ * Runtime: 0 ms | Memory: 12.20
 MB
  */
 
-back(rem);
-        return ans;
-    }
+        // for(auto it : mp){
+        //     if(it.second % 2 == 0){
+        //         count += it.second / 2;
+        //     }else{
+        //         count += int(it.second / 2);
+        //         rem += it.second % 2;
+        }
+            if(it.second % 2 != 0) rem++;
+        //     }
+        // }
+        // vector<int> ans;
+        // ans.push_back(count);
+        // ans.push_back(rem);
+        return {count, rem};
+    }
 };
+

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repositoryVersion": "1.0",
   "createdAt": "2026-10-02T19:18:54.533Z",
-  "updatedAt": "2026-12-25T15:37:34.826Z",
+  "updatedAt": "2026-12-25T15:40:47.388Z",
   "problems": {
     "1": {
       "platform": "LeetCode",
@@ -5630,8 +5630,8 @@
       "sheets": [],
       "contest": null,
       "runtime": "0 ms",
-      "memory": "12.13\nMB",
-      "solvedAt": "2026-12-25T15:37:34.826Z",
+      "memory": "12.20\nMB",
+      "solvedAt": "2026-12-25T15:40:47.388Z",
       "url": "https://leetcode.com/problems/maximum-number-of-pairs-in-array/",
       "views": [
         "2341-maximum-number-of-pairs-in-array"
