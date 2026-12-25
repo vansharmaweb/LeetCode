@@ -2,7 +2,7 @@
 
 A collection of LeetCode questions to ace the coding interview! - Created using [GitGrind](https://github.com/GitGrindHQ/gitgrind)
 
-![Total Solved](https://img.shields.io/badge/Solved-244-blue?style=flat-square) ![Easy](https://img.shields.io/badge/Easy-175-22c55e?style=flat-square) ![Medium](https://img.shields.io/badge/Medium-68-eab308?style=flat-square) ![Hard](https://img.shields.io/badge/Hard-1-ef4444?style=flat-square)
+![Total Solved](https://img.shields.io/badge/Solved-245-blue?style=flat-square) ![Easy](https://img.shields.io/badge/Easy-176-22c55e?style=flat-square) ![Medium](https://img.shields.io/badge/Medium-68-eab308?style=flat-square) ![Hard](https://img.shields.io/badge/Hard-1-ef4444?style=flat-square)
 
 ## LeetCode Topics
 
@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2126-destroying-asteroids](https://github.com/vansharmaweb/LeetCode/tree/main/2126-destroying-asteroids) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/vansharmaweb/LeetCode/tree/main/2144-minimum-cost-of-buying-candies-with-discount) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/vansharmaweb/LeetCode/tree/main/2221-find-triangular-sum-of-an-array) |
+| [2341-maximum-number-of-pairs-in-array](https://github.com/vansharmaweb/LeetCode/tree/main/2341-maximum-number-of-pairs-in-array) |
 | [2404-most-frequent-even-element](https://github.com/vansharmaweb/LeetCode/tree/main/2404-most-frequent-even-element) |
 | [2418-sort-the-people](https://github.com/vansharmaweb/LeetCode/tree/main/2418-sort-the-people) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/vansharmaweb/LeetCode/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations) |
@@ -245,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1189-maximum-number-of-balloons](https://github.com/vansharmaweb/LeetCode/tree/main/1189-maximum-number-of-balloons) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/vansharmaweb/LeetCode/tree/main/1221-split-a-string-in-balanced-strings) |
 | [1704-determine-if-string-halves-are-alike](https://github.com/vansharmaweb/LeetCode/tree/main/1704-determine-if-string-halves-are-alike) |
+| [2341-maximum-number-of-pairs-in-array](https://github.com/vansharmaweb/LeetCode/tree/main/2341-maximum-number-of-pairs-in-array) |
 | [2351-first-letter-to-appear-twice](https://github.com/vansharmaweb/LeetCode/tree/main/2351-first-letter-to-appear-twice) |
 | [2404-most-frequent-even-element](https://github.com/vansharmaweb/LeetCode/tree/main/2404-most-frequent-even-element) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/vansharmaweb/LeetCode/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations) |
@@ -418,6 +420,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1010-pairs-of-songs-with-total-durations-divisible-by-60](https://github.com/vansharmaweb/LeetCode/tree/main/1010-pairs-of-songs-with-total-durations-divisible-by-60) |
 | [1189-maximum-number-of-balloons](https://github.com/vansharmaweb/LeetCode/tree/main/1189-maximum-number-of-balloons) |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/vansharmaweb/LeetCode/tree/main/1460-make-two-arrays-equal-by-reversing-subarrays) |
+| [2341-maximum-number-of-pairs-in-array](https://github.com/vansharmaweb/LeetCode/tree/main/2341-maximum-number-of-pairs-in-array) |
 | [2351-first-letter-to-appear-twice](https://github.com/vansharmaweb/LeetCode/tree/main/2351-first-letter-to-appear-twice) |
 | [2404-most-frequent-even-element](https://github.com/vansharmaweb/LeetCode/tree/main/2404-most-frequent-even-element) |
 | [2418-sort-the-people](https://github.com/vansharmaweb/LeetCode/tree/main/2418-sort-the-people) |
