@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repositoryVersion": "1.0",
   "createdAt": "2026-10-02T19:18:54.533Z",
-  "updatedAt": "2026-12-25T15:40:47.388Z",
+  "updatedAt": "2026-12-25T15:48:10.643Z",
   "problems": {
     "1": {
       "platform": "LeetCode",
@@ -5637,6 +5637,28 @@
         "2341-maximum-number-of-pairs-in-array"
       ],
       "commitMessage": "solve(easy): maximum-number-of-pairs-in-array | Array, Hash Table"
+    },
+    "neither-minimum-nor-maximum": {
+      "platform": "LeetCode",
+      "number": "2733",
+      "title": "Neither Minimum nor Maximum",
+      "difficulty": "Easy",
+      "language": "Sort by:",
+      "topics": [
+        "Array",
+        "Sorting"
+      ],
+      "companies": [],
+      "sheets": [],
+      "contest": null,
+      "runtime": "0 ms",
+      "memory": null,
+      "solvedAt": "2026-12-25T15:48:10.643Z",
+      "url": "https://leetcode.com/problems/neither-minimum-nor-maximum/",
+      "views": [
+        "2733-neither-minimum-nor-maximum"
+      ],
+      "commitMessage": "solve(easy): neither-minimum-nor-maximum | Array, Sorting"
     }
   }
 }
