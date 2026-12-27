@@ -1,0 +1,22 @@
+/*
+ * Problem: Largest Even Number (#3798)
+ * Difficulty: Easy
+ * Topics: String
+ * Language: Sort by:
+ * LeetCode URL: https://leetcode.com/problems/largest-even-number/
+ * Solved on: 2026-12-27
+ * Runtime: 0 ms | Memory: 8.46
+MB
+ */
+
+class Solution {
+public:
+    string largestEven(string s) {
+        while(s.length() > 0){
+            if(s.back() == '1') s.pop_back();
+            else return s;
+        }
+    }
+        return "";
+};
+

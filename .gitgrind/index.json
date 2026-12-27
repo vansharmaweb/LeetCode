@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repositoryVersion": "1.0",
   "createdAt": "2026-10-02T19:18:54.533Z",
-  "updatedAt": "2026-12-27T06:11:16.955Z",
+  "updatedAt": "2026-12-27T06:43:05.419Z",
   "problems": {
     "1": {
       "platform": "LeetCode",
@@ -5681,6 +5681,27 @@
         "0414-third-maximum-number"
       ],
       "commitMessage": "solve(easy): third-maximum-number | Array, Sorting"
+    },
+    "largest-even-number": {
+      "platform": "LeetCode",
+      "number": "3798",
+      "title": "Largest Even Number",
+      "difficulty": "Easy",
+      "language": "Sort by:",
+      "topics": [
+        "String"
+      ],
+      "companies": [],
+      "sheets": [],
+      "contest": null,
+      "runtime": "0 ms",
+      "memory": "8.46\nMB",
+      "solvedAt": "2026-12-27T06:43:05.419Z",
+      "url": "https://leetcode.com/problems/largest-even-number/",
+      "views": [
+        "3798-largest-even-number"
+      ],
+      "commitMessage": "solve(easy): largest-even-number | String"
     }
   }
 }
