@@ -4,9 +4,7 @@
  * Topics: Math, String, Simulation
  * Language: Sort by:
  * LeetCode URL: https://leetcode.com/problems/traffic-signal-color/
- * Solved on: 2026-12-17
- * Runtime: 0 ms | Memory: 7.64
-MB
+ * Solved on: 2026-12-27
  */
 
 class Solution {
