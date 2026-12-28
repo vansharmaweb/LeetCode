@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repositoryVersion": "1.0",
   "createdAt": "2026-10-02T19:18:54.533Z",
-  "updatedAt": "2026-12-27T06:43:05.419Z",
+  "updatedAt": "2026-12-28T07:53:49.122Z",
   "problems": {
     "1": {
       "platform": "LeetCode",
@@ -5702,6 +5702,27 @@
         "3798-largest-even-number"
       ],
       "commitMessage": "solve(easy): largest-even-number | String"
+    },
+    "find-indices-of-stable-mountains": {
+      "platform": "LeetCode",
+      "number": "3285",
+      "title": "Find Indices of Stable Mountains",
+      "difficulty": "Easy",
+      "language": "Sort by:",
+      "topics": [
+        "Array"
+      ],
+      "companies": [],
+      "sheets": [],
+      "contest": null,
+      "runtime": "0 ms",
+      "memory": "28.14\nMB",
+      "solvedAt": "2026-12-28T07:53:49.122Z",
+      "url": "https://leetcode.com/problems/find-indices-of-stable-mountains/",
+      "views": [
+        "3285-find-indices-of-stable-mountains"
+      ],
+      "commitMessage": "solve(easy): find-indices-of-stable-mountains | Array"
     }
   }
 }
