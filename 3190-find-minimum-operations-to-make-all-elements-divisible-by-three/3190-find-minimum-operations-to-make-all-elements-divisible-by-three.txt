@@ -1,0 +1,24 @@
+/*
+ * Problem: Find Minimum Operations to Make All Elements Divisible by Three (#3190)
+ * Difficulty: Easy
+ * Topics: Array, Math
+ * Language: Sort by:
+ * LeetCode URL: https://leetcode.com/problems/find-minimum-operations-to-make-all-elements-divisible-by-three/
+ * Solved on: 2026-12-29
+ * Runtime: 0 ms | Memory: 23.22
+MB
+ */
+
+        for(int i = 0; i < nums.size(); i++){
+            }
+        }
+    }
+        return count;
+class Solution {
+public:
+    int minimumOperations(vector<int>& nums) {
+                count++;
+            if(nums[i] % 3 != 0){
+        int count = 0;
+};
+

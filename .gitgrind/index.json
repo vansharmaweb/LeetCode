@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repositoryVersion": "1.0",
   "createdAt": "2026-10-02T19:18:54.533Z",
-  "updatedAt": "2026-12-28T07:53:49.122Z",
+  "updatedAt": "2026-12-29T06:33:25.255Z",
   "problems": {
     "1": {
       "platform": "LeetCode",
@@ -5723,6 +5723,28 @@
         "3285-find-indices-of-stable-mountains"
       ],
       "commitMessage": "solve(easy): find-indices-of-stable-mountains | Array"
+    },
+    "find-minimum-operations-to-make-all-elements-divisible-by-three": {
+      "platform": "LeetCode",
+      "number": "3190",
+      "title": "Find Minimum Operations to Make All Elements Divisible by Three",
+      "difficulty": "Easy",
+      "language": "Sort by:",
+      "topics": [
+        "Array",
+        "Math"
+      ],
+      "companies": [],
+      "sheets": [],
+      "contest": null,
+      "runtime": "0 ms",
+      "memory": "23.22\nMB",
+      "solvedAt": "2026-12-29T06:33:25.255Z",
+      "url": "https://leetcode.com/problems/find-minimum-operations-to-make-all-elements-divisible-by-three/",
+      "views": [
+        "3190-find-minimum-operations-to-make-all-elements-divisible-by-three"
+      ],
+      "commitMessage": "solve(easy): find-minimum-operations-to-make-all-elements-divisible-by-three | Array, Math"
     }
   }
 }
