@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repositoryVersion": "1.0",
   "createdAt": "2026-10-02T19:18:54.533Z",
-  "updatedAt": "2026-12-29T06:33:25.255Z",
+  "updatedAt": "2026-12-30T07:26:12.433Z",
   "problems": {
     "1": {
       "platform": "LeetCode",
@@ -5745,6 +5745,30 @@
         "3190-find-minimum-operations-to-make-all-elements-divisible-by-three"
       ],
       "commitMessage": "solve(easy): find-minimum-operations-to-make-all-elements-divisible-by-three | Array, Math"
+    },
+    "kth-distinct-string-in-an-array": {
+      "platform": "LeetCode",
+      "number": "2053",
+      "title": "Kth Distinct String in an Array",
+      "difficulty": "Easy",
+      "language": "Sort by:",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "String",
+        "Counting"
+      ],
+      "companies": [],
+      "sheets": [],
+      "contest": null,
+      "runtime": "0 ms",
+      "memory": "18.18\nMB",
+      "solvedAt": "2026-12-30T07:26:12.433Z",
+      "url": "https://leetcode.com/problems/kth-distinct-string-in-an-array/",
+      "views": [
+        "2053-kth-distinct-string-in-an-array"
+      ],
+      "commitMessage": "solve(easy): kth-distinct-string-in-an-array | Array, Hash Table"
     }
   }
 }
