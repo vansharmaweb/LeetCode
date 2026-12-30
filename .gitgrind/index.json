@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repositoryVersion": "1.0",
   "createdAt": "2026-10-02T19:18:54.533Z",
-  "updatedAt": "2026-12-30T07:29:04.807Z",
+  "updatedAt": "2026-12-30T07:34:27.769Z",
   "problems": {
     "1": {
       "platform": "LeetCode",
@@ -5785,9 +5785,9 @@
       "companies": [],
       "sheets": [],
       "contest": null,
-      "runtime": "0 ms",
-      "memory": null,
-      "solvedAt": "2026-12-30T07:29:04.807Z",
+      "runtime": "1 ms",
+      "memory": "23.99\nMB",
+      "solvedAt": "2026-12-30T07:34:27.769Z",
       "url": "https://leetcode.com/problems/count-common-words-with-one-occurrence/",
       "views": [
         "2085-count-common-words-with-one-occurrence"

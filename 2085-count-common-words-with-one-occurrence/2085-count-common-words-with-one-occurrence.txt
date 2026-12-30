@@ -5,23 +5,24 @@
  * Language: Sort by:
  * LeetCode URL: https://leetcode.com/problems/count-common-words-with-one-occurrence/
  * Solved on: 2026-12-30
- * Runtime: 0 ms | Memory: null
+ * Runtime: 1 ms | Memory: 23.99
+MB
  */
 
-    int countWords(vector<string>& words1, vector<string>& words2) {
-        unordered_map<string, int> mp;
-        for(string s : words1){
-            mp[s]++;
         }
         for(string s : words2){
-            mp[s]++;
+            mp2[s]++;
         }
-        for(auto it : mp){
-            if(it.second == 2){
+        for(auto [word, freq] : mp1){
+            if(freq == 1 && mp2[word] == 1){
         }
                 count++;
             }
         int count = 0;
-        return count;
-    }
+        unordered_map<string, int> mp1, mp2;
+        for(string s : words1){
+            mp1[s]++;
+    int countWords(vector<string>& words1, vector<string>& words2) {
+class Solution {
+public:
 
