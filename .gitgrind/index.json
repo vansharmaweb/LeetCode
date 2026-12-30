@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repositoryVersion": "1.0",
   "createdAt": "2026-10-02T19:18:54.533Z",
-  "updatedAt": "2026-12-30T07:26:12.433Z",
+  "updatedAt": "2026-12-30T07:29:04.807Z",
   "problems": {
     "1": {
       "platform": "LeetCode",
@@ -5769,6 +5769,30 @@
         "2053-kth-distinct-string-in-an-array"
       ],
       "commitMessage": "solve(easy): kth-distinct-string-in-an-array | Array, Hash Table"
+    },
+    "count-common-words-with-one-occurrence": {
+      "platform": "LeetCode",
+      "number": "2085",
+      "title": "Count Common Words With One Occurrence",
+      "difficulty": "Easy",
+      "language": "Sort by:",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "String",
+        "Counting"
+      ],
+      "companies": [],
+      "sheets": [],
+      "contest": null,
+      "runtime": "0 ms",
+      "memory": null,
+      "solvedAt": "2026-12-30T07:29:04.807Z",
+      "url": "https://leetcode.com/problems/count-common-words-with-one-occurrence/",
+      "views": [
+        "2085-count-common-words-with-one-occurrence"
+      ],
+      "commitMessage": "solve(easy): count-common-words-with-one-occurrence | Array, Hash Table"
     }
   }
 }
