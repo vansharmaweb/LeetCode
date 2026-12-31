@@ -2,7 +2,7 @@
 
 A collection of LeetCode questions to ace the coding interview! - Created using [GitGrind](https://github.com/GitGrindHQ/gitgrind)
 
-![Total Solved](https://img.shields.io/badge/Solved-252-blue?style=flat-square) ![Easy](https://img.shields.io/badge/Easy-183-22c55e?style=flat-square) ![Medium](https://img.shields.io/badge/Medium-68-eab308?style=flat-square) ![Hard](https://img.shields.io/badge/Hard-1-ef4444?style=flat-square)
+![Total Solved](https://img.shields.io/badge/Solved-253-blue?style=flat-square) ![Easy](https://img.shields.io/badge/Easy-184-22c55e?style=flat-square) ![Medium](https://img.shields.io/badge/Medium-68-eab308?style=flat-square) ![Hard](https://img.shields.io/badge/Hard-1-ef4444?style=flat-square)
 
 ## LeetCode Topics
 
@@ -370,6 +370,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | --- |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/vansharmaweb/LeetCode/tree/main/2481-minimum-cuts-to-divide-a-circle) |
+
+### Graph Theory
+
+|  |
+| --- |
+| [1791-find-center-of-star-graph](https://github.com/vansharmaweb/LeetCode/tree/main/1791-find-center-of-star-graph) |
 
 ### Greatest Common Divisor
 

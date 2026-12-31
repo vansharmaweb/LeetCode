@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repositoryVersion": "1.0",
   "createdAt": "2026-10-02T19:18:54.533Z",
-  "updatedAt": "2026-12-30T07:34:27.769Z",
+  "updatedAt": "2026-12-31T06:01:03.500Z",
   "problems": {
     "1": {
       "platform": "LeetCode",
@@ -5793,6 +5793,27 @@
         "2085-count-common-words-with-one-occurrence"
       ],
       "commitMessage": "solve(easy): count-common-words-with-one-occurrence | Array, Hash Table"
+    },
+    "find-center-of-star-graph": {
+      "platform": "LeetCode",
+      "number": "1791",
+      "title": "Find Center of Star Graph",
+      "difficulty": "Easy",
+      "language": "Sort by:",
+      "topics": [
+        "Graph Theory"
+      ],
+      "companies": [],
+      "sheets": [],
+      "contest": null,
+      "runtime": "0 ms",
+      "memory": null,
+      "solvedAt": "2026-12-31T06:01:03.500Z",
+      "url": "https://leetcode.com/problems/find-center-of-star-graph/",
+      "views": [
+        "1791-find-center-of-star-graph"
+      ],
+      "commitMessage": "solve(easy): find-center-of-star-graph | Graph Theory"
     }
   }
 }
