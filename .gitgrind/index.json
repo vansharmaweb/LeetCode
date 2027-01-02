@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repositoryVersion": "1.0",
   "createdAt": "2026-10-02T19:18:54.533Z",
-  "updatedAt": "2026-12-31T06:01:03.500Z",
+  "updatedAt": "2027-01-02T14:39:58.191Z",
   "problems": {
     "1": {
       "platform": "LeetCode",
@@ -5814,6 +5814,28 @@
         "1791-find-center-of-star-graph"
       ],
       "commitMessage": "solve(easy): find-center-of-star-graph | Graph Theory"
+    },
+    "sort-even-and-odd-indices-independently": {
+      "platform": "LeetCode",
+      "number": "2164",
+      "title": "Sort Even and Odd Indices Independently",
+      "difficulty": "Easy",
+      "language": "Sort by:",
+      "topics": [
+        "Array",
+        "Sorting"
+      ],
+      "companies": [],
+      "sheets": [],
+      "contest": null,
+      "runtime": "0 ms",
+      "memory": null,
+      "solvedAt": "2027-01-02T14:39:58.191Z",
+      "url": "https://leetcode.com/problems/sort-even-and-odd-indices-independently/",
+      "views": [
+        "2164-sort-even-and-odd-indices-independently"
+      ],
+      "commitMessage": "solve(easy): sort-even-and-odd-indices-independently | Array, Sorting"
     }
   }
 }

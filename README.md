@@ -2,7 +2,7 @@
 
 A collection of LeetCode questions to ace the coding interview! - Created using [GitGrind](https://github.com/GitGrindHQ/gitgrind)
 
-![Total Solved](https://img.shields.io/badge/Solved-253-blue?style=flat-square) ![Easy](https://img.shields.io/badge/Easy-184-22c55e?style=flat-square) ![Medium](https://img.shields.io/badge/Medium-68-eab308?style=flat-square) ![Hard](https://img.shields.io/badge/Hard-1-ef4444?style=flat-square)
+![Total Solved](https://img.shields.io/badge/Solved-254-blue?style=flat-square) ![Easy](https://img.shields.io/badge/Easy-185-22c55e?style=flat-square) ![Medium](https://img.shields.io/badge/Medium-68-eab308?style=flat-square) ![Hard](https://img.shields.io/badge/Hard-1-ef4444?style=flat-square)
 
 ## LeetCode Topics
 
@@ -96,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/vansharmaweb/LeetCode/tree/main/2108-find-first-palindromic-string-in-the-array) |
 | [2126-destroying-asteroids](https://github.com/vansharmaweb/LeetCode/tree/main/2126-destroying-asteroids) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/vansharmaweb/LeetCode/tree/main/2144-minimum-cost-of-buying-candies-with-discount) |
+| [2164-sort-even-and-odd-indices-independently](https://github.com/vansharmaweb/LeetCode/tree/main/2164-sort-even-and-odd-indices-independently) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/vansharmaweb/LeetCode/tree/main/2221-find-triangular-sum-of-an-array) |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/vansharmaweb/LeetCode/tree/main/2341-maximum-number-of-pairs-in-array) |
 | [2404-most-frequent-even-element](https://github.com/vansharmaweb/LeetCode/tree/main/2404-most-frequent-even-element) |
@@ -787,6 +788,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2089-find-target-indices-after-sorting-array](https://github.com/vansharmaweb/LeetCode/tree/main/2089-find-target-indices-after-sorting-array) |
 | [2126-destroying-asteroids](https://github.com/vansharmaweb/LeetCode/tree/main/2126-destroying-asteroids) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/vansharmaweb/LeetCode/tree/main/2144-minimum-cost-of-buying-candies-with-discount) |
+| [2164-sort-even-and-odd-indices-independently](https://github.com/vansharmaweb/LeetCode/tree/main/2164-sort-even-and-odd-indices-independently) |
 | [2418-sort-the-people](https://github.com/vansharmaweb/LeetCode/tree/main/2418-sort-the-people) |
 | [2733-neither-minimum-nor-maximum](https://github.com/vansharmaweb/LeetCode/tree/main/2733-neither-minimum-nor-maximum) |
 | [2974-minimum-number-game](https://github.com/vansharmaweb/LeetCode/tree/main/2974-minimum-number-game) |

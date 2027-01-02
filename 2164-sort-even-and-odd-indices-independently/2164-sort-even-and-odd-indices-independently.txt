@@ -1,0 +1,23 @@
+/*
+ * Problem: Sort Even and Odd Indices Independently (#2164)
+ * Difficulty: Easy
+ * Topics: Array, Sorting
+ * Language: Sort by:
+ * LeetCode URL: https://leetcode.com/problems/sort-even-and-odd-indices-independently/
+ * Solved on: 2027-01-02
+ * Runtime: 0 ms | Memory: null
+ */
+
+        sort(odd.begin(), odd.end(), greater<int>());
+        sort(even.begin(), even.end());
+        for(int i = 0; i < even.size(); i++){
+            nums[2*i] = even[i];
+        }
+        for(int i = 0; i < odd.size(); i++){
+            nums[2*i+1] = odd[i];
+        }
+
+        return nums;
+    }
+};
+
